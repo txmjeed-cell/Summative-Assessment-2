@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Holidae — Travel Website</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header class="site-header">
+<nav class="nav container">
+    <a href="#" class="nav__logo">Holi<span>dae</span></a>
+
+    <button class="nav__toggle">☰</button>
+
+    <ul class="nav__menu">
+        <li><a href="#home" class="nav__link">Home</a></li>
+        <li><a href="#packages" class="nav__link">Packages</a></li>
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#package" class="nav__link">Featured</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+    </ul>
+</nav>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="home">
+    <div class="hero__content">
+        <h1>Explore The World With Holidae</h1>
+        <p>Luxury travel, unforgettable experiences, and dream destinations.</p>
+        <a href="#packages" class="btn btn--primary">Explore Packages</a>
+    </div>
+</section>
+
+<!-- ================= PACKAGES ================= -->
+<section class="section" id="packages">
+<div class="container">
+    <h2 class="text-center">Popular Packages</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img class="card__image" src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8" />
+            <div class="card__body">
+                <span class="card__location">Maldives</span>
+                <h3>Overwater Paradise</h3>
+                <p>7 nights luxury villa stay</p>
+                <div class="card__price">£1899</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img class="card__image" src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff" />
+            <div class="card__body">
+                <span class="card__location">Greece</span>
+                <h3>Santorini Sunset</h3>
+                <p>Cliffside hotel stay</p>
+                <div class="card__price">£1249</div>
+            </div>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="section" id="about">
+<div class="container">
+    <h2>About Us</h2>
+    <p>
+        Holidae is a travel company dedicated to making dream vacations simple,
+        affordable, and unforgettable.
+    </p>
+</div>
+</section>
+
+<!-- ================= FEATURED PACKAGE ================= -->
+<section class="section" id="package">
+<div class="container">
+    <h2>Featured Package</h2>
+
+    <div class="card">
+        <img class="card__image" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+        <div class="card__body">
+            <h3>Maldives Escape</h3>
+            <p>Private villa, full board, seaplane transfer included.</p>
+            <div class="card__price">£1899</div>
+        </div>
+    </div>
+
+</div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="section" id="contact">
+<div class="container">
+    <h2>Contact Us</h2>
+
+    <form class="form" id="contact-form">
+        <input class="form__input" placeholder="Your Name">
+        <input class="form__input" placeholder="Email">
+        <textarea class="form__textarea" placeholder="Message"></textarea>
+        <button class="btn btn--primary" type="submit">Send</button>
+        <div id="form-message" class="form__message"></div>
+    </form>
+</div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+<div class="container">
+    <p>© 2026 Holidae — All Rights Reserved</p>
+</div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

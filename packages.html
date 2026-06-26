@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse all Holidae holiday packages — from beach escapes to city breaks.">
+    <title>All Packages — Holidae</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header (same on every page) -->
+    <header class="site-header">
+        <nav class="nav container" aria-label="Main navigation">
+            <a href="index.html" class="nav__logo">Holi<span>dae</span></a>
+            <button class="nav__toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu"><i class="fa-solid fa-bars"></i></button>
+            <ul class="nav__menu" id="nav-menu">
+                <li><a href="index.html" class="nav__link">Home</a></li>
+                <li><a href="packages.html" class="nav__link">Packages</a></li>
+                <li><a href="package-detail.html" class="nav__link">Featured</a></li>
+                <li><a href="about.html" class="nav__link">About</a></li>
+                <li><a href="contact.html" class="nav__link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <!-- Page heading -->
+    <section class="section" style="padding-top: var(--space-lg);">
+        <div class="container">
+            <div class="section__heading">
+                <h1>All Holiday Packages</h1>
+                <p>Browse our full collection of carefully curated holiday experiences. From beach paradise to mountain adventures, there's something for everyone.</p>
+            </div>
+
+
+            <!-- Full grid of packages — same card pattern from home, but more of them -->
+            <div class="cards">
+
+                <article class="card fade-in">
+                    <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=800&q=80"
+                         alt="Overwater bungalows in the Maldives" class="card__image">
+                    <div class="card__body">
+                        <span class="card__location">Maldives</span>
+                        <h3>Overwater Paradise</h3>
+                        <p>7 nights in a private overwater villa with full board.</p>
+                        <div class="card__price">£1,899 <span>/ person</span></div>
+                        <a href="package-detail.html" class="btn btn--primary" style="margin-top: 1rem;">View Details</a>
+                    </div>
+                </article>
+
+                <article class="card fade-in">
+                    <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=800&q=80"
+                         alt="Santorini white buildings" class="card__image">
+                    <div class="card__body">
+                        <span class="card__location">Greece</span>
+                        <h3>Santorini Sunsets</h3>
+                        <p>5 nights at a clifftop boutique hotel with sea views.</p>
+                        <div class="card__price">£1,249 <span>/ person</span></div>
+                        <a href="package-detail.html" class="btn btn--primary" style="margin-top: 1rem;">View Details</a>
+                    </div>
+                </article>
+
+                <article class="card fade-in">
+                    <img src="https://images.unsplash.com/photo-1537953773345-d172ccf13cf1?w=800&q=80"
+                         alt="Bali rice terraces" class="card__image">
+                    <div class="card__body">
+                        <span class="card__location">Indonesia</span>
+                        <h3>Bali Wellness Retreat</h3>
+                        <p>10 nights of yoga, spa and rainforest exploration.</p>
+                        <div class="card__price">£1,099 <span>/ person</span></div>
+                        <a href="package-detail.html" class="btn btn--primary" style="margin-top: 1rem;">View Details</a>
+                    </div>
+                </article>
+
+                <article class="card fade-in">
+                    <img src="https://images.unsplash.com/photo-1504829857797-ddff29c27927?w=800&q=80"
+                         alt="Northern lights in Iceland" class="card__image">
+                    <div class="card__body">
+                        <span class="card__location">Iceland</span>
+                        <h3>Northern Lights Adventure</h3>
+                        <p>4 nights chasing the aurora and Blue Lagoon visit.</p>
+                        <div class="card__price">£1,549 <span>/ person</span></div>
+                        <a href="package-detail.html" class="btn btn--primary" style="margin-top: 1rem;">View Details</a>
+                    </div>
+                </article>
+
+                <article class="card fade-in">
+                    <img src="https://images.unsplash.com/photo-1492571350019-22de08371fd3?w=800&q=80"
+                         alt="Cherry blossoms in Japan" class="card__image">
+                    <div class="card__body">
+                        <span class="card__location">Japan</span>
+                        <h3>Cherry Blossom Tour</h3>
+                        <p>9 nights through Tokyo, Kyoto and Osaka.</p>
+                        <div class="card__price">£2,199 <span>/ person</span></div>
+                        <a href="package-detail.html" class="btn btn--primary" style="margin-top: 1rem;">View Details</a>
+                    </div>
+                </article>
+
+                <article class="card fade-in">
+                    <img src="https://images.unsplash.com/photo-1585211969224-3e992986159d?w=800&q=80"
+                         alt="Marrakech market" class="card__image">
+                    <div class="card__body">
+                        <span class="card__location">Morocco</span>
+                        <h3>Marrakech &amp; Sahara</h3>
+                        <p>7 nights blending city life with a desert overnight.</p>
+                        <div class="card__price">£999 <span>/ person</span></div>
+                        <a href="package-detail.html" class="btn btn--primary" style="margin-top: 1rem;">View Details</a>
+                    </div>
+                </article>
+
+                <article class="card fade-in">
+                    <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800&q=80"
+                         alt="Eiffel Tower in Paris" class="card__image">
+                    <div class="card__body">
+                        <span class="card__location">France</span>
+                        <h3>Paris Romantic Break</h3>
+                        <p>4 nights in a charming Montmartre hotel with city tour.</p>
+                        <div class="card__price">£729 <span>/ person</span></div>
+                        <a href="package-detail.html" class="btn btn--primary" style="margin-top: 1rem;">View Details</a>
+                    </div>
+                </article>
+
+                <article class="card fade-in">
+                    <img src="https://images.unsplash.com/photo-1518684079-3c830dcef090?w=800&q=80"
+                         alt="Dubai skyline" class="card__image">
+                    <div class="card__body">
+                        <span class="card__location">UAE</span>
+                        <h3>Dubai Luxury Stay</h3>
+                        <p>5 nights in a 5-star resort with desert safari.</p>
+                        <div class="card__price">£1,389 <span>/ person</span></div>
+                        <a href="package-detail.html" class="btn btn--primary" style="margin-top: 1rem;">View Details</a>
+                    </div>
+                </article>
+
+                <article class="card fade-in">
+                    <img src="https://images.unsplash.com/photo-1530541930197-ff16ac917b0e?w=800&q=80"
+                         alt="Caribbean beach" class="card__image">
+                    <div class="card__body">
+                        <span class="card__location">Jamaica</span>
+                        <h3>Caribbean All-Inclusive</h3>
+                        <p>7 nights at a beachfront all-inclusive resort.</p>
+                        <div class="card__price">£1,449 <span>/ person</span></div>
+                        <a href="package-detail.html" class="btn btn--primary" style="margin-top: 1rem;">View Details</a>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer (same on every page) -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div>
+                    <h4>Holidae</h4>
+                    <p>Your trusted partner in unforgettable journeys.</p>
+                </div>
+                <div>
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="packages.html">All Packages</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="contact.html">Help Centre</a></li>
+                        <li><a href="contact.html">Booking Terms</a></li>
+                        <li><a href="contact.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Get in Touch</h4>
+                    <ul>
+                        <li><i class="fa-solid fa-envelope"></i> hello@holidae.example</li>
+                        <li><i class="fa-solid fa-phone"></i> 0800 123 4567</li>
+                        <li><i class="fa-solid fa-location-dot"></i> Bristol, United Kingdom</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2026 Holidae. All rights reserved. Prototype website for academic project.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
